@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Theme Design Colors based on Industrial Roast specifications */
+  --color-primary: #ff8c42; /* toasted orange accent */
+  --color-primary-dark: #cc601b;
+  --color-charcoal: #333333;
+  --color-industrial-bg: #f9f9fa;
+  --color-industrial-border: #e4e4e7;
+  
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-industrial-bg);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom compact table styling and scrollbars */
+.compact-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  color: #6b7280;
+  padding: 0.5rem 1rem;
+}
+
+.compact-table td {
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* Tooltip style */
+.chart-tooltip {
+  background-color: rgba(31, 41, 55, 0.95);
+  border: 1px solid #374151;
+  color: #ffffff;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}

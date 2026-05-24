@@ -1,0 +1,6 @@
+{
+  "name": "Cafetería Malaka Dashboard",
+  "description": "Dashboard para la gestión y análisis de ventas de la Cafetería Malaka, integrado en tiempo real con Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
